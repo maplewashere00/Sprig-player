@@ -82,6 +82,26 @@ import "@maple-and-ember/sprig-player/styles.css";
 
 Import the package stylesheet exactly once from the framework's allowed global-style entry.
 
+## Manual Workflow Setup
+
+The Codex plugin is optional. A developer can install and configure Sprig Player manually by following the same workflow the plugin automates:
+
+1. **Inspect the website.** Confirm it uses React 18.2 through React 19, identify its site-wide layout or app shell, and find the correct global-style entry.
+2. **Install the package.** Clone or download this repository, then run the local tarball installation command from the target website project:
+
+   ```bash
+   npm install ../sprig-player/plugins/sprig-player-installer/vendor/maple-and-ember-sprig-player-0.1.0.tgz
+   ```
+
+3. **Create a site-owned configuration file.** Define the playlist, companion, theme, layout, storage, artwork, volume visibility, notes, and confetti. Start with the [default Sprig example](#default-sprig-example) or [custom companion example](#custom-companion-example) below.
+4. **Create a thin wrapper component.** Import `SprigPlayer`, the site-owned configuration, and the package stylesheet. Import the stylesheet only once.
+5. **Add site-owned assets safely.** Copy or reference audio, artwork, and custom-companion files without overwriting existing assets. DJ Neil is an example companion, not a default package asset.
+6. **Mount the wrapper site-wide.** Add one player to the existing root layout or app shell without replacing unrelated page content.
+7. **Keep playback safe by default.** Do not add autoplay. Give each website a unique storage key and allow real audio events to drive paused and playing state.
+8. **Verify the integration.** Run the target site's TypeScript checks, regression tests, and production build. Manually check mobile layout, keyboard controls, reduced motion, storage, seeking, optional volume controls, track changes, and audio errors.
+
+The testing checklist at [`plugins/sprig-player-installer/skills/install-sprig-player/references/testing-checklist.md`](plugins/sprig-player-installer/skills/install-sprig-player/references/testing-checklist.md) can be used with either the manual workflow or the plugin.
+
 ## Default Sprig example
 
 ```tsx
@@ -266,6 +286,8 @@ The repository includes a minimal skill-only plugin at [`plugins/sprig-player-in
 5. Copy or reference assets without overwriting existing files.
 6. Mount one player without replacing unrelated site content.
 7. Run relevant type, regression, build, accessibility, and responsive checks.
+
+The plugin automates the same steps described in [Manual Workflow Setup](#manual-workflow-setup); it is a convenience, not a requirement for using Sprig Player.
 
 For local desktop testing, add this repository as a marketplace and install the plugin:
 
