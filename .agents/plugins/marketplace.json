@@ -1,0 +1,20 @@
+{
+  "name": "maple-and-ember-local",
+  "interface": {
+    "displayName": "Maple and Ember Local"
+  },
+  "plugins": [
+    {
+      "name": "sprig-player-installer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sprig-player-installer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

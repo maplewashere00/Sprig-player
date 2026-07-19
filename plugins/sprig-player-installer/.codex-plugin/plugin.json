@@ -1,0 +1,20 @@
+{
+  "name": "sprig-player-installer",
+  "version": "0.1.0",
+  "description": "Install and configure the private Sprig Player package in an existing React website.",
+  "author": {
+    "name": "Maple and Ember"
+  },
+  "license": "MIT",
+  "keywords": ["music-player", "react", "sprig", "website-integration"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Sprig Player Installer",
+    "shortDescription": "Add Sprig Player without losing a site's identity.",
+    "longDescription": "Inspect an existing React site, ask only the essential design questions, install the private Sprig Player tarball, mount it safely, and validate the integration.",
+    "developerName": "Maple and Ember",
+    "category": "Developer Tools",
+    "capabilities": ["Write"],
+    "defaultPrompt": "Install Sprig Player in this website and preserve its existing visual identity."
+  }
+}

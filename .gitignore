@@ -1,0 +1,11 @@
+node_modules/
+dist/
+example/dist/
+coverage/
+*.tgz
+*.tar.gz
+!plugins/sprig-player-installer/vendor/maple-and-ember-sprig-player-0.1.0.tgz
+.DS_Store
+.vite/
+.vitest/
+*.log

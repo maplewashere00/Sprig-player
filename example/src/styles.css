@@ -1,0 +1,98 @@
+:root {
+  color: #4e3c6a;
+  font-family: Inter, ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  background: #fff7fb;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 18% 12%, rgb(255 213 236 / 72%), transparent 24rem),
+    radial-gradient(circle at 82% 22%, rgb(210 240 229 / 76%), transparent 23rem),
+    linear-gradient(145deg, #fffaf4, #f9f1ff 55%, #eefaf5);
+}
+
+button {
+  font: inherit;
+}
+
+.demo-shell {
+  min-height: 100vh;
+  padding: 9vh 24px 240px;
+}
+
+.demo-card {
+  width: min(680px, 100%);
+  margin: 0 auto;
+  padding: clamp(28px, 6vw, 58px);
+  border: 1px solid rgb(255 255 255 / 88%);
+  border-radius: 34px;
+  background: rgb(255 255 255 / 66%);
+  box-shadow: 0 24px 80px rgb(78 60 106 / 16%);
+  backdrop-filter: blur(18px);
+}
+
+.demo-eyebrow {
+  margin: 0 0 12px;
+  color: #9a5bb0;
+  font-size: .75rem;
+  font-weight: 850;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+h1 {
+  max-width: 11ch;
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(2.5rem, 8vw, 5.2rem);
+  font-weight: 500;
+  line-height: .95;
+}
+
+.demo-card > p:not(.demo-eyebrow, .demo-note) {
+  max-width: 58ch;
+  margin: 24px 0;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.demo-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.demo-switcher button {
+  padding: 11px 16px;
+  border: 1px solid rgb(154 91 176 / 20%);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 72%);
+  color: #4e3c6a;
+  cursor: pointer;
+}
+
+.demo-switcher button[aria-pressed="true"] {
+  border-color: transparent;
+  background: linear-gradient(135deg, #ec9db5, #9a5bb0);
+  box-shadow: 0 9px 22px rgb(154 91 176 / 20%);
+  color: white;
+}
+
+.demo-switcher button:focus-visible {
+  outline: 3px solid #7555a3;
+  outline-offset: 3px;
+}
+
+.demo-note {
+  margin: 18px 0 0;
+  color: rgb(78 60 106 / 66%);
+  font-size: .82rem;
+}
